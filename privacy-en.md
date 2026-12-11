@@ -22,24 +22,28 @@ Reverse Stack has no accounts and does not ask for your name, email, contacts, p
 - **Game usage data**: games played, game mode, duration, result, progress, tutorial steps, settings changed, screens
   viewed, ads viewed and purchases. They are tied to a random installation identifier, not to your name or a user ID.
 - **Crash data**: a technical report when the game closes because of an error (device model, iOS version, screen and
-  game mode you were in). It is sent even if you do not accept analytics.
+  game mode you were in), with a random installation identifier. It is sent even if you do not accept analytics.
+- **Connection when the game opens**: to be able to send those reports, the game requests its settings from Google each time it opens.
+  That request carries the installation identifier, device model, iOS version and IP address, even if you do not accept analytics.
 - **Advertising data**: advertising identifier (IDFA) only if you allow it in Apple's prompt; identifier for vendors
   (IDFV); IP address and approximate country or region; ads shown and taps.
 - **Purchase**: if you buy "Remove ads", the game receives the purchase confirmation from Apple. Payment is handled by
-  Apple: we never see your payment details.
+  Apple: we never see your payment details. The purchase component is made by Unity. When you tap buy, and when the purchase completes,
+  fails or is cancelled, it sends Unity the identifier for vendors (IDFV), device model, iOS version, language, device storage, boot time,
+  install date, product and price. If the purchase completes, it also sends the transaction number and Apple's receipt.
 
 ## 3. What it is used for and on what legal basis
 | Purpose | Data | Legal basis |
 |---|---|---|
 | Making the game work and remembering your progress | Progress and settings (on the device) | Performance of the service you request by playing |
 | Activating "Remove ads" and restoring it | Purchase | Performance of the purchase contract |
-| Fixing crashes | Crash data | Legitimate interest in the game working well, without personally identifying data |
+| Fixing crashes | Crash data and the connection when the game opens | Legitimate interest in the game working well; they do not include your name or email |
 | Checking whether an update is needed and adjusting how often ads appear | Installation identifier | Consent in the EEA, the UK and Switzerland (without it, the game does not make this request); legitimate interest elsewhere |
 | Learning what people play and where it gets hard, to improve the game | Usage data | Consent in the EEA, the UK and Switzerland; legitimate interest elsewhere |
-| Showing ads, which pay for the free game | Advertising data | Legitimate interest for non-personalized ads |
+| Showing ads, which pay for the free game | Advertising data | Consent in the EEA, the UK and Switzerland; legitimate interest elsewhere |
 | Personalized ads and measuring their performance | Advertising data, IDFA | Consent (and Apple's tracking permission) |
 
-Without your consent, ads are not personalized. The game is the same whatever you choose.
+Without your consent, ads are not personalized: Google may show limited ads and receives your IP address to deliver them. The game is the same whatever you choose.
 
 ## 4. Third parties that process data
 They act as processors or as independent controllers depending on their role. Each one has its own policy.
@@ -48,6 +52,8 @@ They act as processors or as independent controllers depending on their role. Ea
   [policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites)
 - **Google (Firebase Analytics, Crashlytics and Remote Config)**: analytics, crash reports and remote configuration.
   [firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
+- **Unity (Unity IAP)**: the component that handles the purchase. It only receives data if you try to buy.
+  [unity.com/legal/privacy-policy](https://unity.com/legal/privacy-policy)
 - **Apple (App Store, StoreKit)**: download, payment and purchases.
   [apple.com/legal/privacy](https://www.apple.com/legal/privacy/)
 
