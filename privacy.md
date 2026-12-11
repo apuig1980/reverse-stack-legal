@@ -1,0 +1,87 @@
+---
+title: Política de privacidad de Reverse Stack
+lang: es
+---
+
+# Política de privacidad de Reverse Stack
+
+Última actualización: 11 de diciembre de 2026
+
+Reverse Stack es un juego de puzles para iOS. Esta política explica qué datos se tratan cuando juegas, para qué y qué
+puedes decidir.
+
+## 1. Responsable
+- Responsable: el desarrollador de Reverse Stack.
+- Contacto: [tumblepeek@outlook.com](mailto:tumblepeek@outlook.com).
+
+## 2. Qué datos se tratan
+Reverse Stack no tiene cuentas ni te pide nombre, correo, contactos, fotos ni ubicación precisa.
+
+- **Progreso y ajustes**: récords, etapas, profundidad, racha del Desafío diario y
+  opciones. Se guardan solo en tu dispositivo.
+- **Datos de uso del juego**: partidas, modo de juego, duración, resultado, progreso, pasos del tutorial, ajustes
+  cambiados, pantallas vistas, anuncios vistos y compras. Van con un identificador aleatorio de instalación, no con tu nombre ni con un id de usuario.
+- **Datos de fallos**: informe técnico cuando el juego se cierra por un error (modelo del dispositivo, versión de iOS,
+  pantalla y modo en que estabas). Se envía aunque no aceptes la analítica.
+- **Datos de publicidad**: identificador de publicidad (IDFA) solo si lo permites en el aviso de Apple; identificador
+  del proveedor (IDFV); dirección IP y país o región aproximados; anuncios mostrados y toques.
+- **Compra**: si compras «Quitar anuncios», el juego recibe de Apple la confirmación de la compra. El pago lo gestiona
+  Apple: nunca vemos tus datos de pago.
+
+## 3. Para qué se usan y con qué base legal
+| Finalidad | Datos | Base legal |
+|---|---|---|
+| Que el juego funcione y recuerde tu progreso | Progreso y ajustes (en el dispositivo) | Ejecución del servicio que pides al jugar |
+| Activar «Quitar anuncios» y restaurarla | Compra | Ejecución del contrato de compra |
+| Corregir fallos | Datos de fallos | Interés legítimo en que el juego funcione bien, sin datos personales identificativos |
+| Comprobar si hay que actualizar y ajustar la frecuencia de anuncios | Identificador de instalación | Interés legítimo |
+| Saber a qué se juega y dónde cuesta más, para mejorar el juego | Datos de uso | Consentimiento en el EEE, Reino Unido y Suiza; interés legítimo en el resto |
+| Mostrar anuncios, que pagan el juego gratis | Datos de publicidad | Interés legítimo para anuncios no personalizados |
+| Anuncios personalizados y medir su rendimiento | Datos de publicidad, IDFA | Consentimiento (y permiso de rastreo de Apple) |
+
+Sin tu consentimiento, los anuncios no son personalizados. El juego es el mismo digas lo que digas.
+
+## 4. Terceros que tratan datos
+Actúan como encargados o como responsables independientes según su papel. Cada uno tiene su propia política.
+- **Google (AdMob)**: muestra los anuncios y gestiona el consentimiento. [policies.google.com/privacy](https://policies.google.com/privacy).
+  Cómo usa Google los datos de las apps de sus socios:
+  [policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites)
+- **Google (Firebase Analytics, Crashlytics y Remote Config)**: analítica, informes de fallos y configuración remota.
+  [firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
+- **Apple (App Store, StoreKit)**: descarga, pago y compras.
+  [apple.com/legal/privacy](https://www.apple.com/legal/privacy/)
+
+Algunos de estos proveedores pueden tratar datos fuera del Espacio Económico Europeo. Lo hacen con las garantías
+del RGPD (decisiones de adecuación o cláusulas contractuales tipo).
+
+No vendemos tus datos.
+
+## 5. Cuánto tiempo se guardan
+- Progreso y ajustes: hasta que borres el juego.
+- Datos de uso: el plazo de conservación configurado en Google Analytics (máximo 14 meses).
+- Datos de fallos: 90 días (Crashlytics).
+- Datos de publicidad: según las políticas de Google.
+
+## 6. Tus opciones
+- **Rastreo (Apple)**: Ajustes de iOS → Privacidad y seguridad → Rastreo → Reverse Stack.
+- **Consentimiento (EEE, Reino Unido y Suiza)**: en el juego, Ajustes → «Anuncios y privacidad» → «Opciones de privacidad». Puedes aceptar o
+  retirar el consentimiento cuando quieras; retirarlo no afecta a lo tratado antes.
+- **Política**: en el juego, Ajustes → «Anuncios y privacidad» → «Política de privacidad».
+- **Borrar tus datos del dispositivo**: borra la app.
+
+## 7. Tus derechos
+Puedes pedir acceso, rectificación, supresión, oposición, limitación y portabilidad de tus datos escribiendo a
+[tumblepeek@outlook.com](mailto:tumblepeek@outlook.com). Como no tenemos tu nombre ni un id de usuario, quizá necesitemos el identificador de tu
+dispositivo para encontrarlos.
+Si no estás de acuerdo con la respuesta, puedes reclamar ante la Agencia Española de Protección de Datos
+([aepd.es](https://www.aepd.es)) o la autoridad de tu país.
+
+## 8. Menores
+Reverse Stack no está dirigido a menores de 13 años y no recoge datos sabiendo que son de un menor de esa edad. Si eres
+padre, madre o tutor y crees que un menor nos ha dado datos, escríbenos y los borraremos.
+
+## 9. Cambios
+Si esta política cambia, se publica aquí con la fecha nueva. Si el cambio es importante, se avisará en el juego.
+
+---
+English version: [privacy-en.html](https://apuig1980.github.io/reverse-stack-legal/privacy-en.html)
