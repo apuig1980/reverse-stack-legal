@@ -34,7 +34,7 @@ Reverse Stack has no accounts and does not ask for your name, email, contacts, p
 | Making the game work and remembering your progress | Progress and settings (on the device) | Performance of the service you request by playing |
 | Activating "Remove ads" and restoring it | Purchase | Performance of the purchase contract |
 | Fixing crashes | Crash data | Legitimate interest in the game working well, without personally identifying data |
-| Checking whether an update is needed and adjusting how often ads appear | Installation identifier | Legitimate interest |
+| Checking whether an update is needed and adjusting how often ads appear | Installation identifier | Consent in the EEA, the UK and Switzerland (without it, the game does not make this request); legitimate interest elsewhere |
 | Learning what people play and where it gets hard, to improve the game | Usage data | Consent in the EEA, the UK and Switzerland; legitimate interest elsewhere |
 | Showing ads, which pay for the free game | Advertising data | Legitimate interest for non-personalized ads |
 | Personalized ads and measuring their performance | Advertising data, IDFA | Consent (and Apple's tracking permission) |
