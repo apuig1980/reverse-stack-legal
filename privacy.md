@@ -34,7 +34,7 @@ Reverse Stack no tiene cuentas ni te pide nombre, correo, contactos, fotos ni ub
 | Que el juego funcione y recuerde tu progreso | Progreso y ajustes (en el dispositivo) | Ejecución del servicio que pides al jugar |
 | Activar «Quitar anuncios» y restaurarla | Compra | Ejecución del contrato de compra |
 | Corregir fallos | Datos de fallos | Interés legítimo en que el juego funcione bien, sin datos personales identificativos |
-| Comprobar si hay que actualizar y ajustar la frecuencia de anuncios | Identificador de instalación | Interés legítimo |
+| Comprobar si hay que actualizar y ajustar la frecuencia de anuncios | Identificador de instalación | Consentimiento en el EEE, Reino Unido y Suiza (si no lo das, el juego no hace esta consulta); interés legítimo en el resto |
 | Saber a qué se juega y dónde cuesta más, para mejorar el juego | Datos de uso | Consentimiento en el EEE, Reino Unido y Suiza; interés legítimo en el resto |
 | Mostrar anuncios, que pagan el juego gratis | Datos de publicidad | Interés legítimo para anuncios no personalizados |
 | Anuncios personalizados y medir su rendimiento | Datos de publicidad, IDFA | Consentimiento (y permiso de rastreo de Apple) |
