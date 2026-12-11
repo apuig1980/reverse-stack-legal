@@ -22,24 +22,28 @@ Reverse Stack no tiene cuentas ni te pide nombre, correo, contactos, fotos ni ub
 - **Datos de uso del juego**: partidas, modo de juego, duración, resultado, progreso, pasos del tutorial, ajustes
   cambiados, pantallas vistas, anuncios vistos y compras. Van con un identificador aleatorio de instalación, no con tu nombre ni con un id de usuario.
 - **Datos de fallos**: informe técnico cuando el juego se cierra por un error (modelo del dispositivo, versión de iOS,
-  pantalla y modo en que estabas). Se envía aunque no aceptes la analítica.
+  pantalla y modo en que estabas), con un identificador aleatorio de instalación. Se envía aunque no aceptes la analítica.
+- **Conexión al abrir el juego**: para poder enviar esos informes, el juego pide su configuración a Google cada vez que se abre. Esa
+  petición lleva el identificador de instalación, el modelo, la versión de iOS y la dirección IP, también si no aceptas la analítica.
 - **Datos de publicidad**: identificador de publicidad (IDFA) solo si lo permites en el aviso de Apple; identificador
   del proveedor (IDFV); dirección IP y país o región aproximados; anuncios mostrados y toques.
 - **Compra**: si compras «Quitar anuncios», el juego recibe de Apple la confirmación de la compra. El pago lo gestiona
-  Apple: nunca vemos tus datos de pago.
+  Apple: nunca vemos tus datos de pago. El componente de compras es de Unity. Al pulsar comprar, y al completarse, fallar o cancelarse la
+  compra, envía a Unity el identificador del proveedor (IDFV), modelo, versión de iOS, idioma, espacio del dispositivo, hora de arranque,
+  fecha de instalación, producto y precio. Si la compra se completa, también el número de transacción y el recibo de Apple.
 
 ## 3. Para qué se usan y con qué base legal
 | Finalidad | Datos | Base legal |
 |---|---|---|
 | Que el juego funcione y recuerde tu progreso | Progreso y ajustes (en el dispositivo) | Ejecución del servicio que pides al jugar |
 | Activar «Quitar anuncios» y restaurarla | Compra | Ejecución del contrato de compra |
-| Corregir fallos | Datos de fallos | Interés legítimo en que el juego funcione bien, sin datos personales identificativos |
+| Corregir fallos | Datos de fallos y conexión al abrir el juego | Interés legítimo en que el juego funcione bien; no llevan tu nombre ni tu correo |
 | Comprobar si hay que actualizar y ajustar la frecuencia de anuncios | Identificador de instalación | Consentimiento en el EEE, Reino Unido y Suiza (si no lo das, el juego no hace esta consulta); interés legítimo en el resto |
 | Saber a qué se juega y dónde cuesta más, para mejorar el juego | Datos de uso | Consentimiento en el EEE, Reino Unido y Suiza; interés legítimo en el resto |
-| Mostrar anuncios, que pagan el juego gratis | Datos de publicidad | Interés legítimo para anuncios no personalizados |
+| Mostrar anuncios, que pagan el juego gratis | Datos de publicidad | Consentimiento en el EEE, Reino Unido y Suiza; interés legítimo en el resto |
 | Anuncios personalizados y medir su rendimiento | Datos de publicidad, IDFA | Consentimiento (y permiso de rastreo de Apple) |
 
-Sin tu consentimiento, los anuncios no son personalizados. El juego es el mismo digas lo que digas.
+Sin tu consentimiento, los anuncios no son personalizados: Google puede mostrar anuncios limitados y recibe tu dirección IP para enviarlos. El juego es el mismo digas lo que digas.
 
 ## 4. Terceros que tratan datos
 Actúan como encargados o como responsables independientes según su papel. Cada uno tiene su propia política.
@@ -48,6 +52,8 @@ Actúan como encargados o como responsables independientes según su papel. Cada
   [policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites)
 - **Google (Firebase Analytics, Crashlytics y Remote Config)**: analítica, informes de fallos y configuración remota.
   [firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
+- **Unity (Unity IAP)**: componente que gestiona la compra. Solo recibe datos si intentas comprar.
+  [unity.com/legal/privacy-policy](https://unity.com/legal/privacy-policy)
 - **Apple (App Store, StoreKit)**: descarga, pago y compras.
   [apple.com/legal/privacy](https://www.apple.com/legal/privacy/)
 
